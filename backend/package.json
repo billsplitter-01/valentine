@@ -1,0 +1,24 @@
+{
+  "name": "seven-chapters-of-us-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "server": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "seven-chapters-of-us": "file:.."
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

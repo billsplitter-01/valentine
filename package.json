@@ -1,0 +1,19 @@
+{
+  "name": "seven-chapters-of-us",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "server": "npm --prefix backend run server",
+    "start": "node backend/server/index.js",
+    "deploy": "npm run build && npm start",
+    "admin:hash": "node backend/server/hash-password.js",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
